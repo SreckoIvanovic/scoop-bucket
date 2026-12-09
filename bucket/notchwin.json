@@ -1,0 +1,28 @@
+{
+    "version": "1.0.0",
+    "description": "A Dynamic Island-style notch for Windows: music, file shelf, system stats, calendar, weather and notifications.",
+    "homepage": "https://github.com/SreckoIvanovic/NotchWin",
+    "license": "MIT",
+    "notes": "NotchWin starts with Windows by default. Turn it off by right-clicking the open notch.",
+    "architecture": {
+        "64bit": {
+            "url": "https://github.com/SreckoIvanovic/NotchWin/releases/download/v1.0.0/NotchWin.exe",
+            "hash": "b91ca57698d215d4d6bb36dee2c0cf40cbc3c58ea53f3c223f6be231e7933667"
+        }
+    },
+    "bin": "NotchWin.exe",
+    "shortcuts": [
+        [
+            "NotchWin.exe",
+            "NotchWin"
+        ]
+    ],
+    "checkver": "github",
+    "autoupdate": {
+        "architecture": {
+            "64bit": {
+                "url": "https://github.com/SreckoIvanovic/NotchWin/releases/download/v$version/NotchWin.exe"
+            }
+        }
+    }
+}
