@@ -7,6 +7,7 @@
 ```powershell
 scoop bucket add sreckoivanovic https://github.com/SreckoIvanovic/scoop-bucket
 scoop install notchwin
+scoop install gimme-ten
 ```
 
 ## Apps
@@ -14,3 +15,4 @@ scoop install notchwin
 | App | Description |
 |---|---|
 | [NotchWin](https://github.com/SreckoIvanovic/NotchWin) | A Dynamic Island-style notch for Windows: music, file shelf, system stats, calendar, weather and notifications |
+| [Gimme Ten](https://github.com/SreckoIvanovic/gimme-ten) | Covers your screen every 45 minutes until you do ten squats. The camera counts them |
