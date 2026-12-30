@@ -15,6 +15,6 @@ scoop install unclose
 
 | App | Description |
 |---|---|
-| [NotchWin](https://github.com/SreckoIvanovic/NotchWin) | A Dynamic Island-style notch for Windows: music, file shelf, system stats, calendar, weather and notifications |
+| [NotchWin](https://github.com/SreckoIvanovic/NotchWin) | A Dynamic Island-style notch for Windows: music, quick controls, file shelf, system stats, calendar, weather and notifications |
 | [Gimme Ten](https://github.com/SreckoIvanovic/gimme-ten) | Covers your screen every 45 minutes until you do ten squats. The camera counts them |
 | [Unclose](https://github.com/SreckoIvanovic/unclose) | `Ctrl+Shift+T` for all of Windows: reopens the last closed program, document or folder with all its tabs |
