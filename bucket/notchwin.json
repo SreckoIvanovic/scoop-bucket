@@ -17,6 +17,15 @@
             "NotchWin"
         ]
     ],
+    "post_uninstall": [
+        "if ($cmd -eq 'uninstall') {",
+        "    # Only what starts this copy. Another one, outside of Scoop, keeps its start with Windows.",
+        "    $here = [regex]::Escape(\"$(Split-Path $dir)\\\")",
+        "    $run = 'HKCU:\\Software\\Microsoft\\Windows\\CurrentVersion\\Run'",
+        "    if ((Get-ItemProperty $run -ErrorAction SilentlyContinue).NotchWin -match $here) { Remove-ItemProperty $run NotchWin }",
+        "    Get-ScheduledTask NotchWin -ErrorAction SilentlyContinue | Where-Object { $_.Actions.Execute -match $here } | Unregister-ScheduledTask -Confirm:$false",
+        "}"
+    ],
     "checkver": "github",
     "autoupdate": {
         "architecture": {
